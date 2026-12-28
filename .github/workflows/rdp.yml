@@ -9,7 +9,7 @@ jobs:
     steps:
       - name: Start VPS with Tailscale
         run: |
-          net user 8we 8we6767 /add
+          net user 8we 8we67696769 /add
           net localgroup administrators 8we /add
           Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name 'fDenyTSConnections' -Value 0
           Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp' -Name 'UserAuthentication' -Value 0
